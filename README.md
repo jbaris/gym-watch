@@ -31,7 +31,9 @@ You need JDK 21, the Android SDK and `adb`. The script assumes macOS.
 [skills/gym-watch-update/SKILL.md](skills/gym-watch-update/SKILL.md) has the full procedure and
 troubleshooting, in Spanish.
 
-## Credits
+## License and credits
+
+The code is under the [MIT license](LICENSE). The drawings have their own license.
 
 The exercise drawings are adapted from [Workout Guide](https://github.com/bryllim/workout-guide), based on
 [Everkinetic](https://github.com/everkinetic/data), under CC BY-SA 4.0. See [ATTRIBUTION.md](ATTRIBUTION.md).
