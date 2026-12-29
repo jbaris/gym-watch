@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gimnasio</string>
+    <string name="day">Día %1$d</string>
+    <string name="day_short">D%1$d</string>
+    <string name="block_short">S%1$d</string>
+</resources>
